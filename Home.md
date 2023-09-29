@@ -1,6 +1,7 @@
 Welcome to the Nox.Generator wiki!
 
-Features to be considered in future releases:
-* Relations to an Entity with multiple primary keys
+Features Not supported at the moment:
 * Key(s) to an Entity with multiple primary keys
+* Post related entities Ids for Many relations, this needs to be done using Navigation Property (this means will create a new related entity) or do a second call to create a relation to an existing entity
+   ** Our navigation property are producing a circular relation that can not be used
 
