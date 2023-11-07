@@ -3,11 +3,11 @@ Welcome to the Nox.Generator wiki!
 Features Not supported at the moment:
 * Foreign Key(s) to an Entity with multiple primary keys
 * Keys of compound types (StreetAddress, LatLong etc)
-* Post related Entities Ids for a Many Relationship (List of Ids), done only for single
-* Post Related Entity (full entity) = > Our navigation property are producing a circular relation that can not be used
 * Nested Owned Relationships 
 * Localization
    * Entities with compound keys
    * Expand Entities will return default culture translations
    * Owned Entities do not support localized fields
+
+
 
